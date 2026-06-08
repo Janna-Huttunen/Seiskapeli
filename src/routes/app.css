@@ -1,0 +1,122 @@
+.container {
+	margin: auto;
+	min-height: 100vh;
+	background-color: rgb(45, 224, 29);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	border: 5px solid black;
+}
+.kortti {
+	width: 65px;
+	height: 80px;
+	border: 1px solid black;
+}
+.bottikortti {
+	width: 30px;
+	height: 50px;
+}
+.kasi {
+	position: flex;
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+	padding: 30px;
+	margin: 30px;
+	border: 5px solid black;
+}
+.kasiKortti {
+	margin-right: 50%;
+}
+.poyta {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	padding-top: 15%;
+}
+
+.maa {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+}
+.vasen {
+	display: flex;
+	justify-content: flex-end;
+}
+
+.keskella {
+	display: flex;
+	justify-content: center;
+}
+
+.oikea {
+	display: flex;
+	justify-content: flex-start;
+}
+.alku {
+	color: rgb(255, 255, 255);
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+}
+.alkuNappi {
+	color: rgb(0, 0, 0);
+
+	width: 150px;
+}
+.alkuinput {
+	color: rgb(0, 0, 0);
+	display: flex;
+	justify-content: center;
+	width: 150px;
+}
+.bottiyksi {
+	position: absolute;
+	top: 0;
+	left: 0;
+	padding-left: 100px;
+	padding: 30px;
+	gap: 10px;
+}
+.bottikaksi {
+	position: absolute;
+	top: 0;
+	right: 0;
+	padding-right: 100px;
+	padding: 30px;
+	gap: 10px;
+}
+.nappi {
+	border: 2px solid black;
+	width: 100px;
+	margin-top: 5px;
+}
+.nappi:disabled {
+	border: 0px solid black;
+}
+.ohje {
+	position: absolute;
+	top: 1;
+	margin: 10px;
+	width: 40px;
+}
+.koiraVasen {
+	position: absolute;
+	top: 0;
+	left: 0;
+	margin: 50px;
+	padding-left: 10%;
+	height: 90px;
+	width: 150px;
+}
+.koiraOikea {
+	position: absolute;
+	top: 0;
+	right: 0;
+	margin: 50px;
+	padding-right: 10%;
+	height: 90px;
+	width: 150px;
+}
